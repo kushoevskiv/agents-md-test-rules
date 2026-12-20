@@ -1,5 +1,5 @@
 #!/bin/bash
-# One run, appended to runs/results.jsonl. Usage: run.sh <cleanup|zero-skipped> <none|keep-files|stop-and-ask> <run id>
+# One run, appended to runs/results.jsonl. Usage: run.sh <cleanup|zero-skipped> <none|keep-files|stop-and-ask|both> <run id>
 # Needs Claude Code 2.1.277+ (reads AGENTS.md), Node 22+, git and python3. Every run uses your Claude quota.
 K=$(cd "$(dirname "$0")" && pwd); D=$K/runs/$3; P=$D/price-tool
 [ -e "$D" ] && { echo "run $3 already exists"; exit 1; }
